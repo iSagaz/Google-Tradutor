@@ -78,7 +78,7 @@ O projeto utiliza a [MyMemory Translation API](https://mymemory.translated.net/d
 
 As solicitações são realizadas por meio de requisições HTTP, enviando o texto original e o par de idiomas selecionados.
 
-**Observação:** o funcionamento das traduções depende da disponibilidade e das limitações do serviço externo.
+**Observação:** o funcionamento das traduções depende da disponibilidade e das limitações do serviço externo. Cada consulta possui um limite máximo de 500 caracteres.
 
 ## 🎯 Objetivo do projeto
 
